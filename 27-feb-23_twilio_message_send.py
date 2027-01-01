@@ -4,7 +4,7 @@
 # Address :- Bengalore, Karanataka            #
 # Domain Availability Checker Notifier        #
 #                                             #
-#                                             
+#                                             #
 ###############################################
 
 from twilio.rest import Client 
